@@ -12,6 +12,6 @@
 - ⚡ Fun fact: ...
 -->
 
-[![My Skills](https://skillicons.dev/icons?i=docker,postgresql,mysql,redis,elasticsearch,flask,django,python,php,react,vue,swift,flutter,cloudflare,grafana,prometheus,linux,terraform&perline=20)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=docker,linux,terraform,postgresql,mysql,redis,elasticsearch,flask,django,python,php,react,vue,swift,flutter,cloudflare,grafana,prometheus&perline=20)](https://skillicons.dev)
 
 
