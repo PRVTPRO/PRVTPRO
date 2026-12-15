@@ -1,4 +1,4 @@
-- 🔭 Hi, I’ve been working in IT for over 15 years.
+- 🔭 Hi, I’ve been developing my career in the IT sector for over 15 years.
 - 🌱 I handle a variety of projects and initiatives.
 - 🤔 I enjoy engaging work that delivers significant impact. 
 - 👯💬 If you have any promising projects you’d like to collaborate on, get in touch!
